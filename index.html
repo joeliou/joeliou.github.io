@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QuickIn Agent</title>
+<link rel="icon" href="icon.svg">
+<style>
+  body{font:16px/1.7 "Microsoft JhengHei","Noto Sans TC",system-ui,sans-serif;color:#1d2430;margin:0;background:#f6f7f9}
+  main{max-width:760px;margin:0 auto;padding:40px 20px}
+  header{display:flex;gap:14px;align-items:center}
+  h1{margin:0;font-size:28px} h2{font-size:19px;margin-top:32px}
+  .card{background:#fff;border:1px solid #d9dee7;border-radius:10px;padding:20px 24px;margin-top:24px}
+  a{color:#1f5eff} footer{margin-top:40px;color:#667085;font-size:14px}
+</style>
+</head>
+<body><main>
+<header><img src="icon.svg" width="56" height="56" alt=""><h1>QuickIn Agent</h1></header>
+<div class="card">
+<p>QuickIn Agent 是安裝在企業自有 Windows 主機上的備份程式，替使用 SQL Server 的 ERP 系統（例如 DataKing）做每日備份：</p>
+<ul>
+  <li>在本機建立 SQL Server 原生備份並校驗。</li>
+  <li>壓縮後以 AES-256 加密，解密金鑰由客戶授權人員離線保管。</li>
+  <li>上傳到客戶指定的異地位置（SFTP 或客戶自己的 Google 雲端硬碟），並核對檔案完整性。</li>
+</ul>
+<h2>Google 雲端硬碟</h2>
+<p>客戶選擇以 Google 雲端硬碟存放備份時，需由客戶本人登入並授權。QuickIn 只申請 <code>drive.file</code> 權限：只能建立並管理 QuickIn 自己上傳的備份資料夾與檔案，看不到客戶雲端硬碟中的其他內容。</p>
+<p><a href="privacy.html">隱私權政策</a></p>
+</div>
+<footer>聯絡我們：<a href="mailto:j0930880111@gmail.com">j0930880111@gmail.com</a></footer>
+</main></body>
+</html>

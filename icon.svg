@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- QuickIn Agent icon：雷達 Q，指針箭頭衝出圓圈（C1 款） -->
+<defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c222b"/><stop offset="1" stop-color="#0b0e13"/></linearGradient>
+<linearGradient id="sweep" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb8f5"/><stop offset="1" stop-color="#3fb8f5" stop-opacity="0.08"/></linearGradient>
+<clipPath id="disc"><circle cx="236" cy="236" r="150"/></clipPath></defs>
+<rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)"/>
+<g clip-path="url(#disc)"><path d="M236 236 L236 76 A160 160 0 0 1 396 236 Z" fill="url(#sweep)"/>
+<path d="M236 76 V396 M76 236 H396" stroke="#0b0e13" stroke-width="10"/></g>
+<circle cx="236" cy="236" r="150" fill="none" stroke="#3fb8f5" stroke-width="30"/>
+<path d="M236 236 L236 76" stroke="#11161d" stroke-width="30" stroke-linecap="round"/>
+<path d="M266 82 L236 40 L206 82 Z" fill="#11161d" stroke="#11161d" stroke-width="22" stroke-linejoin="round"/>
+<path d="M236 236 L236 76" stroke="#3fb8f5" stroke-width="14" stroke-linecap="round"/>
+<path d="M266 82 L236 40 L206 82 Z" fill="#3fb8f5" stroke="#3fb8f5" stroke-width="8" stroke-linejoin="round"/>
+<circle cx="236" cy="236" r="15" fill="#3fb8f5"/>
+<path d="M296 296 L412 412" stroke="#3fb8f5" stroke-width="34" stroke-linecap="round"/></svg>
